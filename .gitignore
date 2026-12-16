@@ -46,3 +46,4 @@ data/StoredCredential
 /src/main/kotlin/utils/
 /logs/
 /ffmpeg.error.txt
+error.log
