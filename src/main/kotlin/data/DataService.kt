@@ -3,7 +3,6 @@ package com.marcoshier.data
 import com.github.doyaaaaaken.kotlincsv.dsl.csvWriter
 import com.marcoshier.lib.findMatch
 import com.marcoshier.lib.sanitize
-import com.marcoshier.services.MediaProcessingService
 import com.marcoshier.services.MediaService
 import com.marcoshier.services.RefreshService
 import io.github.oshai.kotlinlogging.KotlinLogging
@@ -82,7 +81,7 @@ class DataService: KoinComponent {
 
 
         val projectNames = mutableListOf<String>()
-        var authorNames = mutableListOf<String>()
+        var authorNames: MutableList<String>
         var categoryNames = mutableListOf<String>()
         val authorTypes = linkedMapOf<String, String>()
 

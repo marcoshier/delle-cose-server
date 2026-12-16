@@ -94,8 +94,28 @@
         },
         {
             "id": 5,
+            "name": "SECONDO JOHN CAGE",
+            "year": 9999,
+            "authors": [],
+            "categories": [],
+            "partner": "",
+            "location": "",
+            "slug": "secondojohncage"
+        },
+        {
+            "id": 6,
+            "name": "TRACCE E DERIVE",
+            "year": 9999,
+            "authors": [],
+            "categories": [],
+            "partner": "",
+            "location": "",
+            "slug": "tracceederive"
+        },
+        {
+            "id": 7,
             "name": "ECATE",
-            "year": 2019,
+            "year": 9999,
             "authors": [],
             "categories": [],
             "partner": "",
@@ -103,9 +123,9 @@
             "slug": "ecate"
         },
         {
-            "id": 6,
+            "id": 8,
             "name": "OSPITI A MOLA",
-            "year": 9999,
+            "year": 2019,
             "authors": [],
             "categories": [],
             "partner": "",
@@ -113,7 +133,17 @@
             "slug": "ospitiamola"
         },
         {
-            "id": 7,
+            "id": 9,
+            "name": "INPUT/OUTPUT",
+            "year": 9999,
+            "authors": [],
+            "categories": [],
+            "partner": "",
+            "location": "",
+            "slug": "inputoutput"
+        },
+        {
+            "id": 10,
             "name": "IMPIANTECNICA TAGARELLI",
             "year": 9999,
             "authors": [],
@@ -123,7 +153,7 @@
             "slug": "impiantecnicatagarelli"
         },
         {
-            "id": 8,
+            "id": 11,
             "name": "SISTEMA NEXUS",
             "year": 9999,
             "authors": [],
@@ -133,7 +163,7 @@
             "slug": "sistemanexus"
         },
         {
-            "id": 9,
+            "id": 12,
             "name": "FARMACIA PARTIPILO",
             "year": 9999,
             "authors": [],
@@ -143,7 +173,7 @@
             "slug": "farmaciapartipilo"
         },
         {
-            "id": 10,
+            "id": 13,
             "name": "PIETRE RARE",
             "year": 9999,
             "authors": [],
@@ -153,7 +183,17 @@
             "slug": "pietrerare"
         },
         {
-            "id": 11,
+            "id": 14,
+            "name": "MAUL! IL CASTELLO CONTEMPORANEO",
+            "year": 9999,
+            "authors": [],
+            "categories": [],
+            "partner": "",
+            "location": "",
+            "slug": "maulilcastellocontemporaneo"
+        },
+        {
+            "id": 15,
             "name": "TUTTO IN UNA STANZA",
             "year": 9999,
             "authors": [
@@ -166,7 +206,7 @@
             "slug": "tuttoinunastanza"
         },
         {
-            "id": 12,
+            "id": 16,
             "name": "TUFO DEL SUONO",
             "year": 9999,
             "authors": [],
@@ -176,7 +216,17 @@
             "slug": "tufodelsuono"
         },
         {
-            "id": 13,
+            "id": 17,
+            "name": "PHONè",
+            "year": 9999,
+            "authors": [],
+            "categories": [],
+            "partner": "",
+            "location": "",
+            "slug": "phon"
+        },
+        {
+            "id": 18,
             "name": "PSICO PATOS",
             "year": 9999,
             "authors": [],
@@ -186,17 +236,17 @@
             "slug": "psicopatos"
         },
         {
-            "id": 14,
-            "name": "GEORGIA E ANGELIKI",
+            "id": 19,
+            "name": "HELLO WORLD!",
             "year": 9999,
             "authors": [],
             "categories": [],
             "partner": "",
             "location": "",
-            "slug": "georgiaeangeliki"
+            "slug": "helloworld"
         },
         {
-            "id": 15,
+            "id": 20,
             "name": "CINEMA FLUX1",
             "year": 9999,
             "authors": [],
@@ -206,17 +256,7 @@
             "slug": "cinemaflux1"
         },
         {
-            "id": 16,
-            "name": "",
-            "year": 9999,
-            "authors": [],
-            "categories": [],
-            "partner": "",
-            "location": "",
-            "slug": ""
-        },
-        {
-            "id": 17,
+            "id": 21,
             "name": "15 SEC REFLECT",
             "year": 9999,
             "authors": [],
@@ -226,7 +266,7 @@
             "slug": "15secreflect"
         },
         {
-            "id": 18,
+            "id": 22,
             "name": "WHAT IF",
             "year": 9999,
             "authors": [],
@@ -236,7 +276,7 @@
             "slug": "whatif"
         },
         {
-            "id": 19,
+            "id": 23,
             "name": "TRADERE",
             "year": 9999,
             "authors": [],
@@ -246,7 +286,7 @@
             "slug": "tradere"
         },
         {
-            "id": 20,
+            "id": 24,
             "name": "INCANTO",
             "year": 9999,
             "authors": [],
@@ -256,7 +296,7 @@
             "slug": "incanto"
         },
         {
-            "id": 21,
+            "id": 25,
             "name": "FROM SHADOW",
             "year": 2024,
             "authors": [
@@ -272,7 +312,7 @@
             "slug": "fromshadow"
         },
         {
-            "id": 22,
+            "id": 26,
             "name": "ODIO GLI INDIFFERENTI",
             "year": 9999,
             "authors": [],
@@ -282,7 +322,7 @@
             "slug": "odiogliindifferenti"
         },
         {
-            "id": 23,
+            "id": 27,
             "name": "HOTEL",
             "year": 9999,
             "authors": [
@@ -294,7 +334,7 @@
             "slug": "hotel"
         },
         {
-            "id": 24,
+            "id": 28,
             "name": "CARSICA",
             "year": 9999,
             "authors": [],
@@ -304,7 +344,7 @@
             "slug": "carsica"
         },
         {
-            "id": 25,
+            "id": 29,
             "name": "I LOVE MY LAND",
             "year": 2024,
             "authors": [
@@ -323,7 +363,7 @@
             "slug": "ilovemyland"
         },
         {
-            "id": 26,
+            "id": 30,
             "name": "FOR REAL NOT FOR ART",
             "year": 2024,
             "authors": [
@@ -342,7 +382,7 @@
             "slug": "forrealnotforart"
         },
         {
-            "id": 27,
+            "id": 31,
             "name": "RAGNATELE",
             "year": 9999,
             "authors": [],
@@ -359,8 +399,8 @@
             "type": "internal",
             "projects": [
                 0,
-                25,
-                26
+                29,
+                30
             ]
         },
         {
@@ -370,10 +410,10 @@
             "projects": [
                 0,
                 3,
-                11,
-                21,
+                15,
                 25,
-                26
+                29,
+                30
             ]
         },
         {
@@ -383,9 +423,9 @@
             "projects": [
                 0,
                 3,
-                11,
-                25,
-                26
+                15,
+                29,
+                30
             ]
         },
         {
@@ -466,7 +506,7 @@
             "type": "external",
             "projects": [
                 0,
-                21
+                25
             ]
         },
         {
@@ -555,7 +595,7 @@
             "type": "external",
             "projects": [
                 0,
-                23
+                27
             ]
         },
         {
@@ -603,7 +643,7 @@
             "name": "SERAINA FÄSSLER",
             "type": "external",
             "projects": [
-                21
+                25
             ]
         }
     ],
@@ -615,8 +655,8 @@
                 0,
                 3,
                 4,
-                25,
-                26
+                29,
+                30
             ]
         },
         {
@@ -624,8 +664,8 @@
             "name": "COSTRUZIONE",
             "projects": [
                 0,
-                25,
-                26
+                29,
+                30
             ]
         },
         {
@@ -633,8 +673,8 @@
             "name": "METODOLOGIE",
             "projects": [
                 0,
-                25,
-                26
+                29,
+                30
             ]
         },
         {
@@ -642,9 +682,9 @@
             "name": "PRODUZIONE",
             "projects": [
                 0,
-                21,
                 25,
-                26
+                29,
+                30
             ]
         }
     ]
