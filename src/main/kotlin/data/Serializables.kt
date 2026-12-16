@@ -15,6 +15,7 @@ data class Data (
 
 @Serializable
 data class Project(
+    val id: Int,
     val name: String,
     val year: Int? = null,
     val description: String = "",
@@ -27,16 +28,18 @@ data class Project(
 
 @Serializable
 data class Author(
+    val id: Int,
     val name: String,
+    val type: String,
     val projects: List<Int>
 )
 
 @Serializable
 data class Category(
+    val id: Int,
     val name: String,
     val projects: List<Int>
 )
-
 
 @Serializable
 data class MediaItems(

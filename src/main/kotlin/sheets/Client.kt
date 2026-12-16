@@ -61,7 +61,7 @@ class GoogleSheetsClient() {
 
 
     fun readSheet(spreadsheetId: String): List<List<Any>>? {
-        return readSheet(spreadsheetId, "A:Z")
+        return readSheet(spreadsheetId, "Dataset!A:Z")
     }
 
 

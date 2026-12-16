@@ -22,9 +22,7 @@ class DataService: KoinComponent {
     private val mediaService by inject<MediaService>()
     private val refreshService by inject<RefreshService>()
 
-
     private lateinit var provider: DataProvider
-
 
     private val json = Json { prettyPrint = true }
 
@@ -86,26 +84,28 @@ class DataService: KoinComponent {
         val projectNames = mutableListOf<String>()
         var authorNames = mutableListOf<String>()
         var categoryNames = mutableListOf<String>()
+        val authorTypes = linkedMapOf<String, String>()
 
-        fun parseAuthorNames(query: String): List<String> {
-            return query.split(", ")
+        fun parseAuthorNames(query: String?): List<String> {
+            return query.orEmpty().split(", ").filter { it.isNotBlank() }
         }
 
-        fun parseCategoryNames(query: String): List<String> {
-            return query.split(", ")
+        fun parseCategoryNames(query: String?): List<String> {
+            return query.orEmpty().split(", ").filter { it.isNotBlank() }
         }
 
         dataMap.forEach {
             projectNames.add(it["PROGETTI"]!!)
-            authorNames.addAll(parseAuthorNames(it["AUTORI"]!!))
-            categoryNames.addAll(parseCategoryNames(it["CATEGORIA"]!!))
+            parseAuthorNames(it["AUTORI INT."]).forEach { a -> authorTypes.putIfAbsent(a, "internal") }
+            parseAuthorNames(it["AUTORI EXT."]).forEach { a -> authorTypes.putIfAbsent(a, "external") }
+            categoryNames.addAll(parseCategoryNames(it["CATEGORIA"]))
         }
 
-        authorNames = authorNames.distinct().toMutableList()
+        authorNames = authorTypes.keys.toMutableList()
         categoryNames = categoryNames.distinct().toMutableList()
 
 
-        val projects = dataMap.map {
+        val projects = dataMap.mapIndexed { index, it ->
 
             fun getPartner(): String {
                 val value = it["PARTNER"]
@@ -124,14 +124,15 @@ class DataService: KoinComponent {
             }
 
             Project(
+                index,
                 it["PROGETTI"]!!,
                 it["ANNO"]?.toIntOrNull() ?: 9999,
                 it["DESCRIZIONI"] ?: "",
-                parseAuthorNames(it["AUTORI"]!!).map {
-                    authorNames.indexOf(it)
+                (parseAuthorNames(it["AUTORI INT."]) + parseAuthorNames(it["AUTORI EXT."])).map { an ->
+                    authorNames.indexOf(an)
                 }.sorted(),
-                parseCategoryNames(it["CATEGORIA"]!!).map {
-                    categoryNames.indexOf(it)
+                parseCategoryNames(it["CATEGORIA"]).map { cn ->
+                    categoryNames.indexOf(cn)
                 }.sorted(),
                 getPartner(),
                 getLocation(),
@@ -139,35 +140,34 @@ class DataService: KoinComponent {
             )
         }
 
-        val authors = authorNames.mapIndexed { i, it ->
+        val authors = authorNames.mapIndexed { index, it ->
             val projectsPerAuthor = mutableListOf<Int>()
 
             for (p in projects) {
-                if (p.authors.contains(i)) {
-                    projectsPerAuthor.add(
-                        projects.indexOf(p)
-                    )
+                if (p.authors.contains(index)) {
+                    projectsPerAuthor.add(p.id)
                 }
             }
 
             Author(
+                index,
                 it,
+                authorTypes[it]!!,
                 projectsPerAuthor.sorted()
             )
         }
 
-        val categories = categoryNames.mapIndexed { i, it ->
+        val categories = categoryNames.mapIndexed { index, it ->
             val projectsPerCategory = mutableListOf<Int>()
 
             for (p in projects) {
-                if (p.categories.contains(i)) {
-                    projectsPerCategory.add(
-                        projects.indexOf(p)
-                    )
+                if (p.categories.contains(index)) {
+                    projectsPerCategory.add(p.id)
                 }
             }
 
             Category(
+                index,
                 it,
                 projectsPerCategory.sorted()
             )
@@ -224,6 +224,12 @@ class DataService: KoinComponent {
 
     val authors: List<String>
         get() = data.authors.map { it.name }
+
+    val internalAuthors: List<String>
+        get() = data.authors.filter { it.type == "internal" }.map { it.name }
+
+    val externalAuthors: List<String>
+        get() = data.authors.filter { it.type == "external" }.map { it.name }
 
     val categories: List<String>
         get() = data.categories.map { it.name }
